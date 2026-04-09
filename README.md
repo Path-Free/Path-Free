@@ -4,13 +4,23 @@
 
 I build high-load distributed systems and production AI platforms. Currently focused on LLM-powered applications, RAG pipelines, and intelligent automation.
 
-## What I do
+## What I Do
 
 - Design and build **production AI/LLM systems** (OpenAI, Gemini, RAG, LangChain)
 - Architect **high-load Python backends** (FastAPI, Django, Celery, asyncio)
 - Build **Telegram bots** and business automation platforms
 - Integrate **payment systems**, CRMs, and third-party APIs
 - Mentor Python developers (10+ students, from zero to job-ready)
+
+## Featured Projects
+
+### [RAG Chat API](https://github.com/Path-Free/rag-chat-api)
+Production-ready RAG chatbot API — upload documents, ask questions, get AI-powered answers with source citations.
+`FastAPI` `OpenAI` `ChromaDB` `PostgreSQL` `Docker` `Pydantic v2`
+
+### [Mini-CRM](https://github.com/Path-Free/Mini-CRM)
+Lead distribution microservice with weighted routing, workload balancing, and multi-source support.
+`FastAPI` `SQLAlchemy 2.x` `Pydantic v2` `Docker` `Alembic`
 
 ## Tech Stack
 
