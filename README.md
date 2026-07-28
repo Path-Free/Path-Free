@@ -1,6 +1,6 @@
 # Hi, I'm Alexander Patrikeev
 
-**Senior Python Backend & AI/LLM Engineer**
+**Backend & AI/LLM Engineer**
 
 I build high-load distributed systems and production AI platforms. Currently focused on LLM-powered applications, RAG pipelines, and intelligent automation.
 
